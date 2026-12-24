@@ -20,7 +20,7 @@
   },
   "devDependencies": {
     "tsx": "^4.9.3",
-    "viem": "^2.23.9",
+    "viem": "^2.35.1",
     "typescript": "^5.2.2"
   }
 }

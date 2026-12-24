@@ -36,7 +36,7 @@
     "react-dropzone": "^14.2.2",
     "react-icons": "^4.10.1",
     "react-router-dom": "6",
-    "viem": "^2.23.9",
+    "viem": "^2.35.1",
     "web-vitals": "^3.0.1",
     "zustand": "^4.4.1"
   },
